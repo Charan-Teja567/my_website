@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Candeur Crescent | One of South India's Highest Skyscrapers</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-crescent">GE<br><span class="logo-sub">CRESCENT</span></span>
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#plans" class="nav-link">Floor Plans</a>
+        <a href="#amenities" class="nav-link">Amenities</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#specifications" class="nav-link">Specifications</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-brand">
+        <div class="candeur-badge">
+          <span class="c-badge">C</span>
+          <span class="brand-text">CANDEUR<br><small>BUILDING MADE</small></span>
+        </div>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/building.jpg" alt="Candeur Crescent Tower" class="hero-building-img"/>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">ONE OF SOUTH INDIA'S HIGHEST</p>
+      <h1 class="hero-title">Skyscraper</h1>
+      <div class="hero-contact-float">
+        <div class="contact-item"><i class="fa fa-phone"></i> +91 7997565595</div>
+        <div class="contact-item"><i class="fa fa-envelope"></i> enquiry@candeurcrescent.com</div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-pill">
+        <span class="stat-num">5.5</span>
+        <span class="stat-label">ACRES OF<br>PROJECT AREA</span>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-num">5</span>
+        <span class="stat-label">TOWERS<br>WITH PARKING</span>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-num">5</span>
+        <span class="stat-label">UNITS/FLOOR</span>
+      </div>
+      <div class="stat-pill highlight">
+        <span class="stat-num">62000</span>
+        <span class="stat-label">SQUARE FEET<br>LAVISH CLUBHOUSE</span>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-num">10.1<sup>'</sup></span>
+        <span class="stat-label">CEILING HEIGHT<br>PER EACH FLAT</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="section-eyebrow">WELCOME TO CRESCENT</p>
+          <h2 class="about-heading">LEAP INTO<br>THE SKY<br>WITH<br>CRESCENT</h2>
+          <p class="about-desc">Situated in the heart of Gachibowli/ORR, Hyderabad, Candeur Crescent is the embodiment of luxury and a refined lifestyle for the residents.</p>
+          <p class="about-desc">To establish a new standard for high-rise apartments, Candeur Crescent is designed to change the city skyline of Hyderabad.</p>
+          <p class="rera-num"><strong>RERA No : PO2500004515</strong></p>
+          <a href="#contact" class="btn-enquire">Enquire Now</a>
+        </div>
+        <div class="about-image">
+          <div class="building-circle">
+            <img src="images/building.jpg" alt="Crescent Tower" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FLOOR PLANS SECTION ===== -->
+  <section class="plans-section" id="plans">
+    <div class="container">
+      <div class="plans-header">
+        <div class="plans-title-wrap">
+          <span class="plans-eyebrow">CANDEUR CRESCENT</span>
+          <h2 class="plans-title">PLANS</h2>
+        </div>
+        <div class="plans-toggle">
+          <button class="plan-btn" id="masterPlanBtn" onclick="showPlan('master')">Master Plan</button>
+          <button class="plan-btn active" id="towerPlanBtn" onclick="showPlan('tower')">Tower Plan</button>
+        </div>
+      </div>
+
+      <div class="plan-content" id="masterPlanContent" style="display:none;">
+        <div class="master-plan-display">
+          <div class="floor-card large">
+            <img src="images/building.jpg" alt="Master Plan" />
+            <p>Master Plan Overview</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="plan-content" id="towerPlanContent">
+        <div class="tower-cards">
+          <div class="tower-card" onclick="openLightbox(this)">
+            <div class="tower-img-wrap">
+              <img src="images/building.jpg" alt="Tower A" />
+            </div>
+            <p class="tower-label">Tower A</p>
+          </div>
+          <div class="tower-card" onclick="openLightbox(this)">
+            <div class="tower-img-wrap">
+              <img src="images/building.jpg" alt="Tower B" />
+            </div>
+            <p class="tower-label">Tower B</p>
+          </div>
+          <div class="tower-card" onclick="openLightbox(this)">
+            <div class="tower-img-wrap">
+              <img src="images/building.jpg" alt="Tower C" />
+            </div>
+            <p class="tower-label">Tower C</p>
+          </div>
+          <div class="tower-card" onclick="openLightbox(this)">
+            <div class="tower-img-wrap">
+              <img src="images/building.jpg" alt="Tower D" />
+            </div>
+            <p class="tower-label">Tower D</p>
+          </div>
+          <div class="tower-card" onclick="openLightbox(this)">
+            <div class="tower-img-wrap">
+              <img src="images/building.jpg" alt="Tower E" />
+            </div>
+            <p class="tower-label">Tower E</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="plans-footer">
+        <a href="#" class="btn-download"><i class="fa fa-download"></i> Download Brochure</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AMENITIES SECTION ===== -->
+  <section class="amenities-section" id="amenities">
+    <div class="container">
+      <div class="amenities-header">
+        <div class="amenities-title-wrap">
+          <span class="amenities-eyebrow">AMENITIES</span>
+        </div>
+        <div class="amenities-toggle">
+          <button class="amenity-tab-btn active" onclick="switchAmenity('outdoor', this)">OUTDOOR AMENITIES</button>
+          <button class="amenity-tab-btn" onclick="switchAmenity('clubhouse', this)">CLUBHOUSE AMENITIES</button>
+        </div>
+      </div>
+
+      <div class="amenities-body">
+        <div class="amenities-left">
+          <h3 class="amenity-tagline">An Amalgamation<br>of <span>Luxurious</span><br>Amenities & Natural<br>Elements</h3>
+          <a href="#contact" class="btn-enquire-dark">Enquire Now</a>
+        </div>
+        <div class="amenities-right">
+          <div class="amenity-grid" id="outdoorGrid">
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/1.png" alt="Indoor BadMinton Hall"/></div><p>Indoor BadMinton Hall</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/2.png" alt="Mini Cricket Pitching"/></div><p>Mini Cricket Pitching</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/3.png" alt="Cycling Track"/></div><p>Cycling Track</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/4.png" alt="Tropical Plantation"/></div><p>Tropical Plantation</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/5.png" alt="Amphitheatre"/></div><p>Amphitheatre</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/6.png" alt="Half Basket Ball Court"/></div><p>Half Basket Ball Court</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/10.png" alt="Lawn"/></div><p>Lawn</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/12.png" alt="Water Body"/></div><p>Water Body</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/13.png" alt="Free Running Parkour"/></div><p>Free Running Parkour</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/14.png" alt="Rockery Wall"/></div><p>Rockery Wall</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/15.png" alt="Sculptures"/></div><p>Sculptures</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/16.png" alt="Stepping Stones"/></div><p>Stepping Stones</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/17.png" alt="Outdoor Gym"/></div><p>Outdoor Gym</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/18.png" alt="Children Play Area"/></div><p>Children Play Area</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/19.png" alt="Creek Walk"/></div><p>Creek Walk</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/20.png" alt="Security Cabins"/></div><p>Security Cabins</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/21.png" alt="Pharmacy"/></div><p>Pharmacy</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/22.png" alt="Half Basket Ball Court"/></div><p>Half Basket Ball Court</p></div>
+          </div>
+          <div class="amenity-grid" id="clubhouseGrid" style="display:none;">
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/23.png" alt="Swimming Pool"/></div><p>Swimming Pool</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/24.png" alt="Gymnasium"/></div><p>Gymnasium</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/25.png" alt="Yoga Room"/></div><p>Yoga Room</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/26.png" alt="Spa & Sauna"/></div><p>Spa & Sauna</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/27.png" alt="Banquet Hall"/></div><p>Banquet Hall</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/28.png" alt="Mini Theatre"/></div><p>Mini Theatre</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/29.png" alt="Library"/></div><p>Library</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/30.png" alt="Game Room"/></div><p>Game Room</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/31.png" alt="Business Centre"/></div><p>Business Centre</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/32.png" alt="Indoor Games"/></div><p>Indoor Games</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/33.png" alt="Creche"/></div><p>Creche</p></div>
+            <div class="amenity-item"><div class="amenity-icon"><img src="icons/34.png" alt="Squash Court"/></div><p>Squash Court</p></div>
+          </div>
+          <div class="amenity-nav">
+            <button class="amenity-nav-btn" id="prevAmenity" onclick="scrollAmenities(-1)"><i class="fa fa-chevron-left"></i></button>
+            <button class="amenity-nav-btn" id="nextAmenity" onclick="scrollAmenities(1)"><i class="fa fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY SECTION ===== -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="gallery-header">
+        <div class="gallery-title-wrap">
+          <span class="gallery-eyebrow">PROJECT</span>
+          <h2 class="gallery-title">GALLERYS</h2>
+        </div>
+        <div class="gallery-tabs">
+          <button class="gallery-tab active" onclick="switchGallery('video', this)"><i class="fa fa-play-circle"></i> VIDEO GALLERY</button>
+          <button class="gallery-tab" onclick="switchGallery('image', this)"><i class="fa fa-image"></i> IMAGE GALLERY</button>
+        </div>
+      </div>
+      <div class="gallery-body">
+        <div class="gallery-nav gallery-nav-left" onclick="slideGallery(-1)"><i class="fa fa-chevron-left"></i></div>
+        <div class="gallery-track" id="videoGallery">
+          <div class="gallery-card">
+            <div class="video-thumb" onclick="openVideo('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+              <img src="images/building.jpg" alt="Model Apartment Tour"/>
+              <div class="play-btn"><i class="fab fa-youtube"></i></div>
+            </div>
+            <p>Candeur Crescent Project | Model Apartment Tour</p>
+          </div>
+          <div class="gallery-card">
+            <div class="video-thumb" onclick="openVideo('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+              <img src="images/building.jpg" alt="Project Drone Tour"/>
+              <div class="play-btn"><i class="fab fa-youtube"></i></div>
+            </div>
+            <p>Candeur Crescent Project Drone Tour</p>
+          </div>
+          <div class="gallery-card">
+            <div class="video-thumb" onclick="openVideo('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+              <img src="images/building.jpg" alt="Project Overview"/>
+              <div class="play-btn"><i class="fab fa-youtube"></i></div>
+            </div>
+            <p>Candeur Crescent | Overview</p>
+          </div>
+        </div>
+        <div class="gallery-track" id="imageGallery" style="display:none;">
+          <div class="gallery-card">
+            <img src="images/building.jpg" alt="Gallery 1" class="gallery-img" onclick="openImgLightbox(this)"/>
+          </div>
+          <div class="gallery-card">
+            <img src="images/building.jpg" alt="Gallery 2" class="gallery-img" onclick="openImgLightbox(this)"/>
+          </div>
+          <div class="gallery-card">
+            <img src="images/building.jpg" alt="Gallery 3" class="gallery-img" onclick="openImgLightbox(this)"/>
+          </div>
+        </div>
+        <div class="gallery-nav gallery-nav-right" onclick="slideGallery(1)"><i class="fa fa-chevron-right"></i></div>
+      </div>
+      <div class="plans-footer">
+        <a href="#" class="btn-download"><i class="fa fa-download"></i> Download Brochure</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPECIFICATIONS ===== -->
+  <section class="specs-section" id="specifications">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-eyebrow-light">PROJECT</span>
+        <h2 class="section-title-light">SPECIFICATIONS</h2>
+      </div>
+      <div class="specs-grid">
+        <div class="spec-card">
+          <div class="spec-icon"><i class="fa fa-building"></i></div>
+          <h4>Structure</h4>
+          <p>RCC Framed Structure with AAC Block Masonry</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-icon"><i class="fa fa-door-open"></i></div>
+          <h4>Main Door</h4>
+          <p>8' Height Teak Wood Frame with Designer Panel Door</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-icon"><i class="fa fa-chess-board"></i></div>
+          <h4>Flooring</h4>
+          <p>Vitrified Tiles of Size 800x800mm in Living & Dining</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-icon"><i class="fa fa-faucet"></i></div>
+          <h4>Plumbing</h4>
+          <p>CP Fittings of Jaquar or Equivalent Brand</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-icon"><i class="fa fa-bolt"></i></div>
+          <h4>Electrical</h4>
+          <p>Concealed Copper Wiring with Modular Switches</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-icon"><i class="fa fa-paint-brush"></i></div>
+          <h4>Painting</h4>
+          <p>Emulsion Paint with POP Finish on Walls & Ceiling</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEIGHBOURHOOD ===== -->
+  <section class="neighbourhood-section" id="projects">
+    <div class="container">
+      <div class="nbh-header">
+        <span class="nbh-eyebrow">LOCATION</span>
+        <h2 class="nbh-title">NEIGHBOURHOOD</h2>
+      </div>
+      <div class="nbh-grid">
+        <div class="nbh-col">
+          <div class="nbh-category">
+            <div class="nbh-cat-icon"><i class="fa fa-laptop-code"></i></div>
+            <h4>IT / Corporates</h4>
+          </div>
+          <ul>
+            <li>TCS ORR – 0.9 Kms</li>
+            <li>ICICI BLP – 0.9 Kms</li>
+            <li>Wipro - 2 Kms</li>
+            <li>Google – 2 Kms</li>
+            <li>Infosys – 4 Kms</li>
+            <li>IBM – 4 Kms</li>
+            <li>Deloitte – 4.5 Kms</li>
+            <li>Financial District – 5 Kms</li>
+          </ul>
+        </div>
+        <div class="nbh-col">
+          <div class="nbh-category">
+            <div class="nbh-cat-icon"><i class="fa fa-graduation-cap"></i></div>
+            <h4>Education</h4>
+          </div>
+          <ul>
+            <li>The University of Hyderabad – 2.6 Kms</li>
+            <li>IIT Hyderabad – 4.2 Kms</li>
+            <li>Bolden Chapel University – 4Kms</li>
+            <li>Sanjeevareddypu International School – Near Opp</li>
+            <li>Mary Dean Stella Pre School</li>
+            <li>Brilliance Middle School</li>
+            <li>Glendale International School</li>
+            <li>Meridian International School</li>
+            <li>Sree Vani International School</li>
+            <li>Success International School</li>
+          </ul>
+        </div>
+        <div class="nbh-col">
+          <div class="nbh-category">
+            <div class="nbh-cat-icon"><i class="fa fa-hospital"></i></div>
+            <h4>Hospitals</h4>
+          </div>
+          <ul>
+            <li>Glitter Specialty Hospital – 3.5 Kms</li>
+            <li>KIMS Hospitals – 4 Kms</li>
+            <li>AIG Hospitals – 7.5 Kms</li>
+            <li>Continental Hospital – 3.2 Kms</li>
+          </ul>
+        </div>
+        <div class="nbh-image">
+          <img src="images/building.jpg" alt="Crescent Tower" />
+        </div>
+      </div>
+      <div class="nbh-grid nbh-grid-lower">
+        <div class="nbh-col">
+          <div class="nbh-category">
+            <div class="nbh-cat-icon"><i class="fa fa-film"></i></div>
+            <h4>Entertainment</h4>
+          </div>
+          <ul>
+            <li>Sarath City Capital Malls – 6 Kms</li>
+            <li>IKEA Mall – 6 Kms</li>
+            <li>SLN Terraces – 7.5 Kms</li>
+            <li>Ramoji Film City – 40 Kms</li>
+            <li>The Universal Shopping Mall</li>
+            <li>Bharaghpur Shopping Mall</li>
+            <li>South India Shopping Mall</li>
+            <li>Yousuf Guda Club</li>
+            <li>Acres Mall</li>
+          </ul>
+        </div>
+        <div class="nbh-col">
+          <div class="nbh-category">
+            <div class="nbh-cat-icon"><i class="fa fa-road"></i></div>
+            <h4>Connectivity</h4>
+          </div>
+          <ul>
+            <li>Rajiv Gandhi to Airport – 28 Kms</li>
+            <li>Hyderabad Railway Station – 19 Kms</li>
+            <li>Gachibowli ORR – 1 Kms</li>
+            <li>Madinaguda Metro Station – 7 Kms</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-eyebrow-light">GET IN TOUCH</span>
+        <h2 class="section-title-light">CONTACT US</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-detail">
+            <i class="fa fa-phone"></i>
+            <div>
+              <h5>Call Us</h5>
+              <p>+91 7997565595</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <i class="fa fa-envelope"></i>
+            <div>
+              <h5>Email Us</h5>
+              <p>enquiry@candeurcrescent.com</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <i class="fa fa-location-dot"></i>
+            <div>
+              <h5>Visit Us</h5>
+              <p>Gachibowli, Hyderabad, Telangana</p>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" onsubmit="submitForm(event)">
+            <div class="form-row">
+              <input type="text" placeholder="Your Name" required />
+              <input type="tel" placeholder="Phone Number" required />
+            </div>
+            <input type="email" placeholder="Email Address" required />
+            <textarea placeholder="Your Message" rows="4"></textarea>
+            <button type="submit" class="btn-submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STICKY BOTTOM BAR ===== -->
+  <div class="sticky-bar">
+    <p>Wanna Visit Our Site? Make an Appointment.</p>
+    <a href="#contact" class="btn-appointment">Make an Appointment</a>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-crescent footer-logo-text">GE<br><span class="logo-sub">CRESCENT</span></span>
+          <p>RERA No : PO2500004515</p>
+        </div>
+        <div class="footer-links">
+          <h5>Quick Links</h5>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#plans">Floor Plans</a>
+          <a href="#amenities">Amenities</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-contact">
+          <h5>Contact Info</h5>
+          <p><i class="fa fa-phone"></i> +91 7997565595</p>
+          <p><i class="fa fa-envelope"></i> enquiry@candeurcrescent.com</p>
+          <p><i class="fa fa-location-dot"></i> Gachibowli, Hyderabad</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Candeur Crescent. All Rights Reserved. | Developed with ❤</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== LIGHTBOX MODAL ===== -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-inner" onclick="event.stopPropagation()">
+      <button class="lightbox-close" onclick="closeLightbox()"><i class="fa fa-times"></i></button>
+      <img src="" alt="Floor Plan" id="lightboxImg" />
+    </div>
+  </div>
+
+  <!-- VIDEO MODAL -->
+  <div class="lightbox" id="videoModal" onclick="closeVideo()">
+    <div class="lightbox-inner video-modal-inner" onclick="event.stopPropagation()">
+      <button class="lightbox-close" onclick="closeVideo()"><i class="fa fa-times"></i></button>
+      <iframe id="videoFrame" src="" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/917997565595" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
